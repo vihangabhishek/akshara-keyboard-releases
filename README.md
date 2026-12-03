@@ -14,6 +14,5 @@ This is a beta: Sinhala/Tamil layouts and transliteration are basic; full predic
 
 Signing certificate SHA-256: `b993e7de9acd7ef02cb36ae171e0498255175ec86ccd4bf7ee56094b2150485d`
 
-Contact: vihangaabisheka@outlook.com
 
 This repository contains public APKs and update metadata only. Private source and signing credentials are not published here.
