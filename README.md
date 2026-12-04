@@ -8,14 +8,15 @@ Akshara is a privacy-first Android keyboard with English, Sinhala, Singlish and 
 
 | Release | Installation |
 | --- | --- |
+| [Akshara 0.10.5](https://github.com/vihangabhishek/akshara-keyboard-releases/releases/tag/v0.10.5) | Latest. Install over Akshara 0.10.4 with the same signing certificate. |
 | [Akshara 0.10.4](https://github.com/vihangabhishek/akshara-keyboard-releases/releases/tag/v0.10.4) | Fresh install with the new Akshara signing certificate. Android 7.0 or later. |
 | [Lumora Keyboard 0.10.3](https://github.com/vihangabhishek/akshara-keyboard-releases/releases/tag/v0.10.3) | Previous signed release retained for existing Lumora users. |
 
-Both releases use application ID `lk.lumora.keyboard`. To switch from Lumora to Akshara, export your local profile where available, uninstall Lumora and install the Akshara APK. Uninstalling deletes local settings and themes. The in-app update feed for Lumora remains on 0.10.3.
+All releases use application ID `lk.lumora.keyboard`. To switch from Lumora to Akshara, export your local profile where available, uninstall Lumora and install the Akshara APK. Uninstalling deletes local settings and themes. The in-app update feed for Lumora remains on 0.10.3. Akshara 0.10.5 and later use the separate Akshara feed.
 
 ### Signing certificate SHA-256
 
-- Akshara 0.10.4 · `fe2f0464e37c94152e4a36ffb1b722b65f7c4436cb965a8b432f7c4a2c94c5a3`
+- Akshara 0.10.4 and later · `fe2f0464e37c94152e4a36ffb1b722b65f7c4436cb965a8b432f7c4a2c94c5a3`
 - Lumora 0.10.3 · `b993e7de9acd7ef02cb36ae171e0498255175ec86ccd4bf7ee56094b2150485d`
 
 Each release includes the APK, corresponding source, and license notices.
