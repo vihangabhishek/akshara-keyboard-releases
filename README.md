@@ -1,18 +1,17 @@
-# Lumora Keyboard
+# Akshara
 
-## Android beta 0.4.0
+<img src="akshara-logo.png" alt="Akshara app icon" width="128">
 
-[Download APK](https://raw.githubusercontent.com/vihangabhishek/lumora-keyboard-releases/main/Lumora-Keyboard-0.4.0.apk) · Android 7.0 or later
+Akshara is a privacy-first Android keyboard with English, Sinhala, Singlish and Tamil typing. Typing stays on the device.
 
-Blue glass keyboard with English, Sinhala, Singlish and Tamil layouts. New rounded settings cards, height and text-size controls, sound and vibration options, high contrast, spacebar cursor movement, and typing/deletion fixes.
+## Download
 
-No Google services, ads or analytics. Typing stays on your device. About → Updates checks this repository; Android asks you to confirm installation.
+[Latest release and corresponding source](https://github.com/vihangabhishek/lumora-keyboard-releases/releases/tag/v0.10.3) · Android 7.0 or later
 
-**Upgrading from 0.1/0.2:** those debug builds used lost, different signing keys. Uninstall the old app once before installing 0.4. This deletes local settings and photo themes. Subsequent releases must use the same 0.4 signing identity.
+The current v0.10.3 APK was published as **Lumora Keyboard**. Its application ID is `lk.lumora.keyboard`. Use **About → Check for updates** to check for compatible releases. Android asks you to confirm installation.
 
-This is a beta: Sinhala/Tamil layouts and transliteration are basic; full prediction and handwriting are not included. Automated unit/lint checks and Android 10 emulator typing/update-verification tests passed. Physical-device and future signed-upgrade testing remain necessary.
+If you are still using the 0.1 or 0.2 debug builds, their signing certificates differ. Moving from either debug build requires an uninstall, which deletes its local settings and themes.
 
-Signing certificate SHA-256: `b993e7de9acd7ef02cb36ae171e0498255175ec86ccd4bf7ee56094b2150485d`
+Release signing certificate SHA-256: `b993e7de9acd7ef02cb36ae171e0498255175ec86ccd4bf7ee56094b2150485d`.
 
-
-This repository contains public APKs and update metadata only. Private source and signing credentials are not published here.
+This repository hosts public downloads, corresponding source archives, licenses and update metadata.
