@@ -1,8 +1,8 @@
 {
-  "versionCode": 20,
-  "versionName": "0.11.0",
-  "apkUrl": "https://github.com/vihangabhishek/akshara-keyboard-releases/releases/download/v0.11.0/Akshara-0.11.0.apk",
-  "sha256": "50527fc51f94f733c4196a5079774e643ca2ec4b5957dc049bf018c775692620",
-  "sizeBytes": 20253785,
+  "versionCode": 21,
+  "versionName": "0.12.0",
+  "apkUrl": "https://github.com/vihangabhishek/akshara-keyboard-releases/releases/download/v0.12.0/Akshara-0.12.0.apk",
+  "sha256": "cc87196a6325c93d94ee3e2b7d205a4af26342ff66d1f88642d0d75739fb5e29",
+  "sizeBytes": 19639612,
   "minSdk": 24
 }

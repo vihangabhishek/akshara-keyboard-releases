@@ -8,7 +8,8 @@ Akshara is a privacy-first Android keyboard with English, Sinhala, Singlish and 
 
 | Release | Installation |
 | --- | --- |
-| [Akshara 0.11.0](https://github.com/vihangabhishek/akshara-keyboard-releases/releases/tag/v0.11.0) | Latest signed Akshara release. |
+| [Akshara 0.12.0](https://github.com/vihangabhishek/akshara-keyboard-releases/releases/tag/v0.12.0) | Latest signed Akshara release. |
+| [Akshara 0.11.0](https://github.com/vihangabhishek/akshara-keyboard-releases/releases/tag/v0.11.0) | Previous signed Akshara release. |
 | [Akshara 0.10.8](https://github.com/vihangabhishek/akshara-keyboard-releases/releases/tag/v0.10.8) | Previous signed Akshara release. |
 | [Akshara 0.10.6](https://github.com/vihangabhishek/akshara-keyboard-releases/releases/tag/v0.10.6) | Previous signed Akshara release. |
 | [Akshara 0.10.5](https://github.com/vihangabhishek/akshara-keyboard-releases/releases/tag/v0.10.5) | Previous Akshara release. Install over Akshara 0.10.4 with the same signing certificate. |
